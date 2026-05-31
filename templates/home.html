@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block title %}Overview{% endblock %}
+
+{% block content %}
+<div class="wrap">
+    <section class="banner">
+        <span class="pill">Protected Sign-In</span>
+        <h1>Your campus identity, secured</h1>
+        <p>
+            Sign in to access course portals, email, and multi-factor protected resources.
+            All connections are encrypted end-to-end.
+        </p>
+        <div class="cta-row">
+            <a href="{{ url_for('login') }}" class="btn btn-fill">Access Your Account</a>
+            <a href="{{ url_for('security') }}" class="btn btn-outline">Security Overview</a>
+        </div>
+    </section>
+
+    <section class="grid-3">
+        <article class="tile">
+            <h3>Single sign-on</h3>
+            <p>One login for campus systems, library databases, and lab environments.</p>
+        </article>
+        <article class="tile">
+            <h3>Multi-factor ready</h3>
+            <p>Accounts with enhanced protection may be asked for an authenticator code after password entry.</p>
+        </article>
+        <article class="tile">
+            <h3>24/7 monitoring</h3>
+            <p>Automated systems watch for unusual sign-in patterns and lock suspicious sessions.</p>
+        </article>
+    </section>
+
+    <section class="panel" style="margin-top: 2rem;">
+        <h2>Need help signing in?</h2>
+        <p class="sub">Use your assigned username (e.g. studentA or studentB) and campus password.</p>
+        <a href="{{ url_for('login') }}" class="btn btn-fill">Go to sign-in page</a>
+    </section>
+</div>
+{% endblock %}

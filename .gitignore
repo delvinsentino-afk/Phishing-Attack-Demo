@@ -1,0 +1,4 @@
+stolen_credentials.txt
+__pycache__/
+*.pyc
+.env
